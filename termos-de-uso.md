@@ -4,9 +4,6 @@ permalink: /termos-de-uso.html
 ---
 
 # Termos de Uso — Central AI Studio
-
-> **Rascunho para revisão.** Este documento ainda não está publicado nem deve ser tratado como termos vigentes. Revise as práticas e publique em uma URL pública antes de enviar o app OAuth ao Google para verificação.
-
 **Última revisão:** 28 de dezembro de 2026  
 **Responsável:** Luan Lucas Pimentel  
 **Contato:** luanlucaspimentel@gmail.com
