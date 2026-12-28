@@ -10,7 +10,7 @@ permalink: /politica-de-privacidade.html
 
 ## 1. Escopo
 
-Esta política descreve o tratamento de dados pelo Central AI Studio, um aplicativo local de criação e organização de conteúdo e conexão opcional com canais do YouTube. Ela cobre a versão do projeto examinada para este rascunho. Funções, provedores e fluxos podem mudar; mudanças relevantes exigem atualização desta política.
+Esta política descreve o tratamento de dados pelo Central AI Studio, um aplicativo local de criação e organização de conteúdo e conexão opcional com canais do YouTube. Ela descreve os recursos do projeto examinados em 28 de dezembro de 2026. Funções, provedores e fluxos podem mudar; mudanças relevantes exigem atualização desta política.
 
 O Central AI Studio é operado localmente pelo responsável. A aplicação local não funciona como um serviço de hospedagem multiusuário.
 
