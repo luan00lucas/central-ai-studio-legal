@@ -4,9 +4,6 @@ permalink: /politica-de-privacidade.html
 ---
 
 # Política de Privacidade — Central AI Studio
-
-> **Rascunho para revisão.** Este documento ainda não está publicado nem deve ser tratado como política vigente. Antes de enviar o app OAuth ao Google para verificação, o responsável precisa revisar as práticas descritas, publicar este texto em uma URL pública e confirmar os dados de contato e o domínio.
-
 **Última revisão:** 28 de dezembro de 2026  
 **Responsável pelo Central AI Studio:** Luan Lucas Pimentel  
 **Contato de privacidade e suporte:** luanlucaspimentel@gmail.com
